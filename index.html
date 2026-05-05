@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Bingo Matemático</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <header>
+    <h1>🎲 Bingo Matemático</h1>
+    <p>Aprende jugando</p>
+  </header>
+
+  <section class="controls card">
+    <h2>Configuración</h2>
+
+    <div class="input-group">
+      <label>Tema</label>
+      <select id="tema">
+        <option value="enteros">Números enteros</option>
+        <option value="potencias">Potencias</option>
+        <option value="raices">Raíces</option>
+      </select>
+    </div>
+
+    <div class="input-group">
+      <label>Rango</label>
+      <div class="range">
+        <input type="number" id="min" value="-5">
+        <span>a</span>
+        <input type="number" id="max" value="15">
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button class="btn primary" onclick="generarCarton()">Generar cartón</button>
+      <button class="btn secondary" onclick="sacarBola()">Sacar bola</button>
+    </div>
+  </section>
+
+  <section class="game">
+
+    <div class="card bola-card">
+      <h2>🎯 Bola actual</h2>
+      <div id="bola">--</div>
+    </div>
+
+    <div class="card">
+      <h2>🧾 Tu cartón</h2>
+      <div id="carton"></div>
+    </div>
+
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
